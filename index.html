@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agung Ivan | Junior Front-End Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+header h1 {
+    font-size: 34px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 40px 20px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: fadeUp 1s ease-in-out;
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills {
+    text-align: center;
+}
+
+.skills span {
+    display: inline-block;
+    background: #1e3a8a;
+    color: white;
+    padding: 8px 15px;
+    margin: 6px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #2563eb;
+}
+
+.project {
+    margin-bottom: 25px;
+    padding: 20px;
+    border-left: 5px solid #1e3a8a;
+    background: #f8fafc;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e0e7ff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-top: 30px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="foto-Agung.jpeg" alt="Agung Ivan" class="profile-pic">
+    <h1>Agung Ivan</h1>
+    <p>Junior Front-End Developer | Accounting Graduate</p>
+    <button onclick="hireMe()">Hire Me</button>
+</header>
+<a href="CV-Agung-Ivan.pdf" download>
+    <button>Download CV</button>
+</a>
+<section>
+    <h2>About Me</h2>
+    <p style="text-align:center; line-height:1.6;">
+        I am a Junior Front-End Developer with a background in Accounting.
+        I build responsive and user-friendly websites using HTML, CSS, and JavaScript.
+        I am passionate about learning and ready to grow in a professional remote environment.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+        <span>Git & GitHub</span>
+        <span>Bootstrap</span>
+        <span>Accounting</span>
+        <span>Tax Basics</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Company Profile Website</h3>
+        <p>Responsive website built using HTML and CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>Attendance System Interface</h3>
+        <p>Front-end interface with JavaScript validation and responsive dashboard.</p>
+    </div>
+
+    <div class="project">
+        <h3>Landing Page Project</h3>
+        <p>Modern UI design with interactive elements.</p>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:agungivan743@gmail.com">agungivan743@gmail.com</a></p>
+    <p>Phone: 081249076815</p>
+</section>
+
+<footer>
+    © 2026 Agung Ivan | Junior Front-End Developer
+</footer>
+
+<script>
+function hireMe() {
+    alert("Thank you for visiting my portfolio! I am open for junior front-end opportunities.");
+}
+</script>
+
+</body>
+</html>
